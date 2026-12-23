@@ -73,7 +73,7 @@ The programmatic triage scans for these pattern families:
 |----------|-----------|---------|
 | Network | `http-request-api`, `curl-wget-nc`, `socket-connect`, `dns-exfil`, `known-c2`, `metadata-endpoint`, `http-post-data` | `https.request()`, `curl`, `dns.resolve`, `169.254.169.254` |
 | Credentials | `credential-files`, `system-files`, `homedir-read` | `~/.ssh/id_rsa`, `~/.aws/credentials`, `/etc/shadow` |
-| Crypto | `crypto-wallets`, `seed-mnemonic`, `browser-wallets` | `~/.bitcoin/`, `wallet.dat`, MetaMask directories |
+| Crypto | `crypto-wallets`, `seed-mnemonic`, `browser-wallets` | `~/.bitcoin/`, `wallet.dat`, Nano's `wallets.ldb`, MetaMask directories |
 | Environment | `env-bulk-dump`, `env-iterate-all`, `env-filter-pattern`, `env-regex-secrets`, `env-spread-into-payload` | `JSON.stringify(process.env)`, `Object.keys(process.env).filter()` |
 | Execution | `dynamic-exec`, `base64-decode-exec`, `marshal-pickle`, `child-process`, `string-concat-hide` | `new Function()`, `eval()`, `execSync()`, `.join('')` |
 | Build/Install | `install-script`, `build-injection` | `preinstall`, `BannerPlugin`, webpack injection |
