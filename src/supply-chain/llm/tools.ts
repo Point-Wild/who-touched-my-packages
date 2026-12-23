@@ -34,7 +34,7 @@ const THREAT_INDICATORS: Array<{ name: string; pattern: RegExp; weight: number; 
   { name: 'homedir-read', category: 'creds', pattern: /homedir\(\).*readFile|os\.homedir\(\).*readFile|expanduser.*open|Path\.home\(\)/gi, weight: 3 },
 
   // ── Crypto Wallet Theft ───────────────────────────────────
-  { name: 'crypto-wallets', category: 'crypto', pattern: /\.bitcoin\/|\.ethereum\/|\.solana\/|wallet\.dat|keystore\/|\.electrum\/|\.monero\/|\.exodus\//gi, weight: 4 },
+  { name: 'crypto-wallets', category: 'crypto', pattern: /\.bitcoin\/|\.ethereum\/|\.solana\/|wallet\.dat|keystore\/|\.electrum\/|\.monero\/|\.exodus\/|wallets\.ldb/gi, weight: 4 },
   { name: 'seed-mnemonic', category: 'crypto', pattern: /mnemonic|seed.?phrase|bip39|bip44|recovery.?phrase|secret.?recovery/gi, weight: 3 },
   { name: 'browser-wallets', category: 'crypto', pattern: /metamask|phantom|solflare|nkbihfbeogaeao|chrome.*extensions.*wallet/gi, weight: 4 },
 
